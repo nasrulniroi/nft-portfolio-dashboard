@@ -1,0 +1,37 @@
+# NFT Portfolio Dashboard - Protocol/DEX Configuration
+protocols:
+  - id: uniswap-v3
+    name: Uniswap V3
+    type: dex
+    chains: [ethereum, arbitrum, polygon, base, bsc]
+    status: active
+    
+  - id: sushiswap
+    name: SushiSwap
+    type: dex
+    chains: [ethereum, arbitrum, polygon, bsc]
+    status: active
+    
+  - id: curve
+    name: Curve Finance
+    type: dex
+    chains: [ethereum, arbitrum, polygon, base]
+    status: active
+    
+  - id: balancer
+    name: Balancer
+    type: dex
+    chains: [ethereum, arbitrum, polygon]
+    status: active
+    
+  - id: aave-v3
+    name: Aave V3
+    type: lending
+    chains: [ethereum, arbitrum, polygon, base, avalanche]
+    status: active
+    
+  - id: compound-v3
+    name: Compound V3
+    type: lending
+    chains: [ethereum, base, arbitrum, polygon]
+    status: active
